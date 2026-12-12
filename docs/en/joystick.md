@@ -66,6 +66,8 @@ If devices are not in stock at official store, you do not want to build them you
 ### GVL224
 For a long time building FFBeast comapatible devices. He has both joystick, rudders, throttles and collectives in his collection. Visit [**his page**](https://gvl224.com/) for details 
 
+### Marksman Flight Devices
+С самого начала развивает движуху на русскоязячном пространстве. Делает как устроства так и модификации реальных авиа постов управления на FFB. Стучать [**сюда**](https://t.me/MarksmanFlightDevice)
 
 
 
